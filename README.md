@@ -75,6 +75,10 @@ brew install ffmpeg
 
 # Ubuntu/Debian
 sudo apt install ffmpeg
+
+# Windows
+winget install ffmpeg
+# or: choco install ffmpeg
 ```
 
 ### 2. Install the plugin

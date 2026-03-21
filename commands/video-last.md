@@ -38,4 +38,4 @@ If no videos found, tell the user.
 
 ### 3. Analyze
 
-Tell the user which file you found (name + size + date). Then invoke the `letmewatch` skill to process it using `${CLAUDE_PLUGIN_ROOT}/skills/letmewatch/video-extract.sh`.
+Tell the user which file you found (name + size + date). Then invoke the `letmewatch` skill to process it using `${CLAUDE_PLUGIN_ROOT}/skills/letmewatch/video-extract.py`.

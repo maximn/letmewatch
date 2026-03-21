@@ -34,7 +34,7 @@ Analyze video content by extracting key frames using ffmpeg scene detection and 
 Run the extraction script bundled with this skill:
 
 ```
-bash ${CLAUDE_PLUGIN_ROOT}/skills/letmewatch/video-extract.sh "<video_path>"
+python3 ${CLAUDE_PLUGIN_ROOT}/skills/letmewatch/video-extract.py "<video_path>"
 ```
 
 Read the output to find:
