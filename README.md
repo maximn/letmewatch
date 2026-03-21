@@ -58,7 +58,7 @@ Claude: Extracting frames... 15 scene changes detected.
         clears input instead of preserving it.
 ```
 
-Instead of processing video natively, letmewatch uses **ffmpeg scene detection** — it only captures frames where the visuals actually change. Like how [LogRocket](https://logrocket.com) focuses on user interactions, not idle screens.
+Instead of processing video natively, letmewatch uses **ffmpeg scene detection** — it only captures frames where the visuals actually change. No idle screens, no wasted frames.
 
 - A 2-minute screen recording → ~15-20 frames
 - Static moments → skipped entirely
