@@ -1,0 +1,11 @@
+{
+  "name": "letmewatch",
+  "version": "1.0.0",
+  "description": "Give Claude eyes for video. Extracts key frames using scene detection and lets Claude analyze screen recordings, bug reports, tutorials, and any video content.",
+  "author": {
+    "name": "Binyamin Eden"
+  },
+  "repository": "https://github.com/BinyaminEden/letmewatch",
+  "license": "MIT",
+  "keywords": ["video", "screen-recording", "scene-detection", "ffmpeg"]
+}
