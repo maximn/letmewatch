@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "letmewatch",
-      "source": ".",
+      "source": "./",
       "description": "Analyze videos with scene detection — screen recordings, bug reports, tutorials, demos.",
       "version": "1.0.0"
     }
